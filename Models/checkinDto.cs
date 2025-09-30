@@ -1,4 +1,7 @@
-public class CheckInDto
+namespace FactoryVisitorApp.Models
 {
-    public DateTime CheckInTime { get; set; }
+    public class CheckInDto
+    {
+        public DateTime CheckInTime { get; set; }
+    }
 }

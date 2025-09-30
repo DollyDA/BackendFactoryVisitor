@@ -4,7 +4,7 @@ namespace FactoryVisitorApp.Data
 {
     public class DBHelper
     {
-        private static string connectionString = "Server=localhost;Database=factory_visitor_db;Uid=root;Pwd=Abhisarma@2003;";
+        private static string connectionString = "Server=localhost;Database=factory_visitor_db;Uid=root;Pwd=DOLLY@01dhoted01;";
 
         public static MySqlConnection GetConnection()
         {

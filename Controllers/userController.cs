@@ -8,7 +8,7 @@ using System.Text;
 namespace FactoryVisitorApp.Controllers
 {
     [ApiController]
-    [Route("api/[controller]")]
+    [Route("api/user")]
     public class UserController : ControllerBase
     {
         [HttpPost("register")]
@@ -90,6 +90,19 @@ public IActionResult UpdateUser(int id, [FromBody] User updatedUser)
         return NotFound(new { message = "User not found or no changes made" });
     }
 }
+
+[HttpGet("active")]
+    public IActionResult GetActiveUsers()
+    {
+        using var conn = DBHelper.GetConnection();
+        conn.Open();
+
+        string query = "SELECT COUNT(*) FROM Users";
+        var cmd = new MySqlCommand(query, conn);
+        int count = Convert.ToInt32(cmd.ExecuteScalar());
+
+        return Ok(count);
+    }
 
 [HttpGet("admins")]
     public IActionResult GetAdmins()

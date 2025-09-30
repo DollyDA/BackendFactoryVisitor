@@ -1,0 +1,4 @@
+- [x] Fix register endpoint to include Purpose in INSERT query
+- [x] Modify register to return VisitorID after insert
+- [x] After insert, fetch all ZoneIDs from Zones table
+- [x] Insert all zones into VisitorZoneAccess for the new visitor

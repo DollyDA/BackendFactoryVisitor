@@ -1,4 +1,4 @@
-@FactoryVisitor_HostAddress = http://localhost:5045
+@FactoryVisitor_HostAddress = http://localhost:3002
 
 GET {{FactoryVisitor_HostAddress}}/weatherforecast/
 Accept: application/json

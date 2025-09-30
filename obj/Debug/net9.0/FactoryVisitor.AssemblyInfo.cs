@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FactoryVisitor")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+884c6b7522e84b8eb2a4f7978d24e9cd0fd31feb")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4b2787a7ac4365a1849eb08d5c01b7f2f476a3ef")]
 [assembly: System.Reflection.AssemblyProductAttribute("FactoryVisitor")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FactoryVisitor")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
